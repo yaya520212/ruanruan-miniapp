@@ -1,0 +1,32 @@
+
+> ruanruan-miniapp@0.0.0 build
+> vite build
+
+vite v8.2.1 building client environment for production...
+[2Ktransforming...✓ 1829 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                                0.65 kB │ gzip:  0.47 kB
+dist/assets/04-sleepy-Bx8hW32N.png                            12.94 kB
+dist/assets/06-teary-CE3nZ3P2.png                             14.24 kB
+dist/assets/03-happy-Bg3yGkn7.png                             14.29 kB
+dist/assets/01-puffed-Cvpd6Sxx.png                            14.76 kB
+dist/assets/05-shy-Degof0bO.png                               14.90 kB
+dist/assets/02-peek-BftanxW2.png                              16.19 kB
+dist/assets/warm-cloud-ready-overlay-v1-CcMk4tUy.png          99.62 kB
+dist/assets/cloud-sea-sound-shell-v1-T2O2D8xQ.png            392.84 kB
+dist/assets/sharing-letter-envelope-v1-BfqHAdRT.png          528.66 kB
+dist/assets/cloud-ai-pencil-cutout-v1-DkIaUzFK.png           530.94 kB
+dist/assets/warm-cloud-cup-base-v1-4rPb5KQH.png              625.80 kB
+dist/assets/top-cloud-crown-v1-CFxGgafu.png                  739.46 kB
+dist/assets/cloud-pencil-case-open-v1-packed-CT1rKHxs.png  1,265.18 kB
+dist/assets/ruanruan-cloud-eraser-cutout-v1-C8qI213B.png   1,649.06 kB
+dist/assets/flyleaf-ownership-page-v1-Buz0YLSA.png         2,099.09 kB
+dist/assets/yunbian-cover-v1-BT-mh9S_.png                  2,248.38 kB
+dist/assets/tool-guide-upper-v1-DkQGWy9Z.png               2,364.72 kB
+dist/assets/tool-guide-lower-v1-BlnT7KJ1.png               2,464.95 kB
+dist/assets/preface-character-comic-v4-BSBBzZxa.png        6,270.27 kB
+dist/assets/index-iPkFGOz6.css                                80.81 kB │ gzip: 19.74 kB
+dist/assets/index-BUfV0TjH.js                                298.49 kB │ gzip: 99.27 kB
+
+✓ built in 422ms

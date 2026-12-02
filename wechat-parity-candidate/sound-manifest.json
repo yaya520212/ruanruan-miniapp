@@ -1,0 +1,47 @@
+[
+  {
+    "path": "/sounds/collected/music.mp3",
+    "bytes": 3332856,
+    "sha256": "57e018a58b1572d549673c5172c79f414c3f842ffb58b18279583440a759a0d6"
+  },
+  {
+    "path": "/sounds/collected/stars-for-you.m4a",
+    "bytes": 2568392,
+    "sha256": "e28468ecc5bc7dec6d6d31031ebbd6e26d76dacd56164acedf56c944d3d0bb9d"
+  },
+  {
+    "path": "/sounds/collected/nsdr-midday-rest-louder.m4a",
+    "bytes": 15615687,
+    "sha256": "d4f75f2dad10080048e977d7be16600c36fd2adec971b5557c5e885cf6b38a35"
+  },
+  {
+    "path": "/sounds/collected/floating-tabs.m4a",
+    "bytes": 3151876,
+    "sha256": "244a96e48a1a141ec855e7c09d4d29ff34d430c66450cb5cd8f17b82aaf5a7e6"
+  },
+  {
+    "path": "/sounds/collected/before-the-lights.mp3",
+    "bytes": 4585923,
+    "sha256": "a0302089d2c05eaa4a472e10068942928634417787fba0bb6c025c9f4d65eada"
+  },
+  {
+    "path": "/sounds/collected/crystal-bowl-balanced.mp3",
+    "bytes": 7417356,
+    "sha256": "b36a6836001cc4ccba9f7578664c38e6d9fb0cef047cd75c6fd1f2c9e12e2a3e"
+  },
+  {
+    "path": "/sounds/collected/hand-rub-good.mp3",
+    "bytes": 4199912,
+    "sha256": "681ea013d9cf4f10acba0dcd1d1e17f8831c4b780a825abb8221678cd0926ac0"
+  },
+  {
+    "path": "/sounds/book-flip-user.mp3",
+    "bytes": 54378,
+    "sha256": "7c8c729525bb747be2dd5c482d4f8d4e6a18f94c7a2ba349881a9472908f0164"
+  },
+  {
+    "path": "/sounds/ruanruan-jelly-long-pop.mp3",
+    "bytes": 8304,
+    "sha256": "85b7ea9f08732be8bcd54fbe9e6473b325ae74ff62019bc4809b8749aac96760"
+  }
+]

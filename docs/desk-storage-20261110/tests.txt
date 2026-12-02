@@ -1,0 +1,1270 @@
+TAP version 13
+# Subtest: offline save survives process restart and retries same operation
+ok 1 - offline save survives process restart and retries same operation
+  ---
+  duration_ms: 3.097291
+  type: 'test'
+  ...
+# Subtest: edits during an inflight upload are also uploaded, never falsely marked saved
+ok 2 - edits during an inflight upload are also uploaded, never falsely marked saved
+  ---
+  duration_ms: 1.412166
+  type: 'test'
+  ...
+# Subtest: empty cloud cannot erase existing local records; cloud restores into a new device
+ok 3 - empty cloud cannot erase existing local records; cloud restores into a new device
+  ---
+  duration_ms: 0.149125
+  type: 'test'
+  ...
+# Subtest: accounts have isolated local stores
+ok 4 - accounts have isolated local stores
+  ---
+  duration_ms: 1.858583
+  type: 'test'
+  ...
+# Subtest: conflicts preserve local and cloud; user can keep local explicitly
+ok 5 - conflicts preserve local and cloud; user can keep local explicitly
+  ---
+  duration_ms: 1.019291
+  type: 'test'
+  ...
+# Subtest: disk quota failure throws before accepting an edit
+ok 6 - disk quota failure throws before accepting an edit
+  ---
+  duration_ms: 0.141667
+  type: 'test'
+  ...
+# Subtest: corrupt local envelope is not replaced with an empty book
+ok 7 - corrupt local envelope is not replaced with an empty book
+  ---
+  duration_ms: 0.14625
+  type: 'test'
+  ...
+# Subtest: legacy import colliding with cloud goes to conflict, not a silent overwrite
+ok 8 - legacy import colliding with cloud goes to conflict, not a silent overwrite
+  ---
+  duration_ms: 0.1225
+  type: 'test'
+  ...
+# Subtest: a newer edit during conflict detection is archived before offering cloud replacement
+ok 9 - a newer edit during conflict detection is archived before offering cloud replacement
+  ---
+  duration_ms: 0.139458
+  type: 'test'
+  ...
+# Subtest: invalid cloud content cannot replace a valid locally backed up journal
+ok 10 - invalid cloud content cannot replace a valid locally backed up journal
+  ---
+  duration_ms: 0.102334
+  type: 'test'
+  ...
+# Subtest: corrupt inner journal stops startup instead of appearing as a fresh empty date
+ok 11 - corrupt inner journal stops startup instead of appearing as a fresh empty date
+  ---
+  duration_ms: 0.081833
+  type: 'test'
+  ...
+# Subtest: unauthenticated callers and foreign app cannot read or write
+ok 12 - unauthenticated callers and foreign app cannot read or write
+  ---
+  duration_ms: 0.918125
+  type: 'test'
+  ...
+# Subtest: owner comes from context, not caller data
+ok 13 - owner comes from context, not caller data
+  ---
+  duration_ms: 4.107333
+  type: 'test'
+  ...
+# Subtest: lost network response can be retried without duplicate revision
+ok 14 - lost network response can be retried without duplicate revision
+  ---
+  duration_ms: 0.785292
+  type: 'test'
+  ...
+# Subtest: stale device cannot overwrite head; both versions remain recoverable
+ok 15 - stale device cannot overwrite head; both versions remain recoverable
+  ---
+  duration_ms: 0.594833
+  type: 'test'
+  ...
+# Subtest: malformed or oversized documents never enter storage
+ok 16 - malformed or oversized documents never enter storage
+  ---
+  duration_ms: 0.740583
+  type: 'test'
+  ...
+# Subtest: account switched during session rejects the previous account cache
+ok 17 - account switched during session rejects the previous account cache
+  ---
+  duration_ms: 0.091667
+  type: 'test'
+  ...
+# Subtest: client-created documents cannot impersonate server backup records
+ok 18 - client-created documents cannot impersonate server backup records
+  ---
+  duration_ms: 0.173625
+  type: 'test'
+  ...
+# Subtest: dated pages use the shared journal timestamp semantics
+ok 19 - dated pages use the shared journal timestamp semantics
+  ---
+  duration_ms: 1.264875
+  type: 'test'
+  ...
+# Subtest: dated writing grows before the pencil and cloud editors instead of being pushed below them
+ok 20 - dated writing grows before the pencil and cloud editors instead of being pushed below them
+  ---
+  duration_ms: 0.557875
+  type: 'test'
+  ...
+# Subtest: the cloud response invitation speaks as Ruanruan and never revives the old magic-pencil label
+ok 21 - the cloud response invitation speaks as Ruanruan and never revives the old magic-pencil label
+  ---
+  duration_ms: 1.4295
+  type: 'test'
+  ...
+# Subtest: Ruanruan keeps short-tap humor and gains a long-press correction mode without delete controls
+ok 22 - Ruanruan keeps short-tap humor and gains a long-press correction mode without delete controls
+  ---
+  duration_ms: 0.26875
+  type: 'test'
+  ...
+# Subtest: the journal page removes the fake title gap and groups time with a quiet written duration
+ok 23 - the journal page removes the fake title gap and groups time with a quiet written duration
+  ---
+  duration_ms: 0.178875
+  type: 'test'
+  ...
+# Subtest: journal time, focus duration and Ruanruan annotation read as three intentional inks
+ok 24 - journal time, focus duration and Ruanruan annotation read as three intentional inks
+  ---
+  duration_ms: 0.266375
+  type: 'test'
+  ...
+# Subtest: everything the user writes keeps the same handwriting as the flyleaf author name
+ok 25 - everything the user writes keeps the same handwriting as the flyleaf author name
+  ---
+  duration_ms: 1.227208
+  type: 'test'
+  ...
+# Subtest: quick notes offer kaomoji and confirmed Ruanruan inline PNGs
+ok 26 - quick notes offer kaomoji and confirmed Ruanruan inline PNGs
+  ---
+  duration_ms: 0.308583
+  type: 'test'
+  ...
+# Subtest: the book keeps front matter and the approved illustrated guide
+ok 27 - the book keeps front matter and the approved illustrated guide
+  ---
+  duration_ms: 0.215917
+  type: 'test'
+  ...
+# Subtest: the illustrated flyleaf fills the fixed book page without adding a scroll surface
+ok 28 - the illustrated flyleaf fills the fixed book page without adding a scroll surface
+  ---
+  duration_ms: 0.437625
+  type: 'test'
+  ...
+# Subtest: the live author name sits over the generated signature line and keeps local editing
+ok 29 - the live author name sits over the generated signature line and keeps local editing
+  ---
+  duration_ms: 0.119208
+  type: 'test'
+  ...
+# Subtest: the sparse cloud crown remains in the shared sky across every book stage
+ok 30 - the sparse cloud crown remains in the shared sky across every book stage
+  ---
+  duration_ms: 0.333541
+  type: 'test'
+  ...
+# Subtest: the first real dated day is page 01 and is titled first-meeting only in the directory
+ok 31 - the first real dated day is page 01 and is titled first-meeting only in the directory
+  ---
+  duration_ms: 2.477542
+  type: 'test'
+  ...
+# Subtest: unfinished later dates do not receive placeholder words in the directory
+ok 32 - unfinished later dates do not receive placeholder words in the directory
+  ---
+  duration_ms: 10.867
+  type: 'test'
+  ...
+# Subtest: the pencil and eraser remain present from the cover onward without a separate today bookmark
+ok 33 - the pencil and eraser remain present from the cover onward without a separate today bookmark
+  ---
+  duration_ms: 0.424375
+  type: 'test'
+  ...
+# Subtest: the unnumbered guide uses the approved two illustrated strips and scroll hint
+ok 34 - the unnumbered guide uses the approved two illustrated strips and scroll hint
+  ---
+  duration_ms: 0.066583
+  type: 'test'
+  ...
+# Subtest: the longer title-free preface comic keeps its intrinsic height and live page heading
+ok 35 - the longer title-free preface comic keeps its intrinsic height and live page heading
+  ---
+  duration_ms: 0.121167
+  type: 'test'
+  ...
+# Subtest: the nickname edit note keeps the user inside the book-and-Ruanruan relationship
+ok 36 - the nickname edit note keeps the user inside the book-and-Ruanruan relationship
+  ---
+  duration_ms: 0.028416
+  type: 'test'
+  ...
+# Subtest: confirming a nickname always shows Ruanruan reply, even when the saved nickname is unchanged
+ok 37 - confirming a nickname always shows Ruanruan reply, even when the saved nickname is unchanged
+  ---
+  duration_ms: 0.073542
+  type: 'test'
+  ...
+# Subtest: the preface comic and nickname area share the same near-full paper width
+ok 38 - the preface comic and nickname area share the same near-full paper width
+  ---
+  duration_ms: 0.081625
+  type: 'test'
+  ...
+# Subtest: front matter handwriting stays subordinate to the printed page copy
+ok 39 - front matter handwriting stays subordinate to the printed page copy
+  ---
+  duration_ms: 0.046791
+  type: 'test'
+  ...
+# Subtest: nickname confirmation is compact and cannot be covered by the page-turn edge
+ok 40 - nickname confirmation is compact and cannot be covered by the page-turn edge
+  ---
+  duration_ms: 0.156708
+  type: 'test'
+  ...
+# Subtest: the ruled-paper baseline is shared by backgrounds and readable text
+ok 41 - the ruled-paper baseline is shared by backgrounds and readable text
+  ---
+  duration_ms: 0.185708
+  type: 'test'
+  ...
+# Subtest: dated pages carry a faint cloud-and-star paper watermark below every writing layer
+ok 42 - dated pages carry a faint cloud-and-star paper watermark below every writing layer
+  ---
+  duration_ms: 0.213125
+  type: 'test'
+  ...
+# Subtest: the directory still turns normally to page 01 without a separate today bookmark
+ok 43 - the directory still turns normally to page 01 without a separate today bookmark
+  ---
+  duration_ms: 0.256333
+  type: 'test'
+  ...
+# Subtest: the directory offers an optional one-word inscription editor without permanent blank lines
+ok 44 - the directory offers an optional one-word inscription editor without permanent blank lines
+  ---
+  duration_ms: 0.216917
+  type: 'test'
+  ...
+# Subtest: opening the app no longer automatically persists an empty date
+ok 45 - opening the app no longer automatically persists an empty date
+  ---
+  duration_ms: 0.032875
+  type: 'test'
+  ...
+# Subtest: the eraser plays the selected recorded CC0 jelly pop instead of a synthetic notification chord
+ok 46 - the eraser plays the selected recorded CC0 jelly pop instead of a synthetic notification chord
+  ---
+  duration_ms: 0.081209
+  type: 'test'
+  ...
+# Subtest: poking Ruanruan cycles only the approved hand-edited and selected quotes
+ok 47 - poking Ruanruan cycles only the approved hand-edited and selected quotes
+  ---
+  duration_ms: 0.16825
+  type: 'test'
+  ...
+# Subtest: the AI pencil writes only today and asks Ruanruan to explain itself everywhere else
+ok 48 - the AI pencil writes only today and asks Ruanruan to explain itself everywhere else
+  ---
+  duration_ms: 0.301791
+  type: 'test'
+  ...
+# Subtest: today has a square task pad in the pencil case that opens over the book and autosaves
+ok 49 - today has a square task pad in the pencil case that opens over the book and autosaves
+  ---
+  duration_ms: 0.089917
+  type: 'test'
+  ...
+# Subtest: empty daily tasks use the confirmed one-to-five math riddles
+ok 50 - empty daily tasks use the confirmed one-to-five math riddles
+  ---
+  duration_ms: 0.0315
+  type: 'test'
+  ...
+# Subtest: the task pad stays visible and becomes a quick return to today away from today
+ok 51 - the task pad stays visible and becomes a quick return to today away from today
+  ---
+  duration_ms: 0.2135
+  type: 'test'
+  ...
+# Subtest: the unseal-today sticky note uses only the recorded page sound without a stacked morning chord
+ok 52 - the unseal-today sticky note uses only the recorded page sound without a stacked morning chord
+  ---
+  duration_ms: 0.067959
+  type: 'test'
+  ...
+# Subtest: visible page-edge arrows are real controls for mouse users, not decorative spans
+ok 53 - visible page-edge arrows are real controls for mouse users, not decorative spans
+  ---
+  duration_ms: 0.066
+  type: 'test'
+  ...
+# Subtest: the dated page removes navigation copy, weather, empty hints and evening ribbon
+ok 54 - the dated page removes navigation copy, weather, empty hints and evening ribbon
+  ---
+  duration_ms: 0.079083
+  type: 'test'
+  ...
+# Subtest: cover, title page, preface, introduction, directory and dated journal share the same fixed book frame
+ok 55 - cover, title page, preface, introduction, directory and dated journal share the same fixed book frame
+  ---
+  duration_ms: 0.927833
+  type: 'test'
+  ...
+# Subtest: a turning sheet carries the visible page content and has a deliberately blank back
+ok 56 - a turning sheet carries the visible page content and has a deliberately blank back
+  ---
+  duration_ms: 0.570791
+  type: 'test'
+  ...
+# Subtest: forward turns reveal the incoming page underneath immediately
+ok 57 - forward turns reveal the incoming page underneath immediately
+  ---
+  duration_ms: 1.997625
+  type: 'test'
+  ...
+# Subtest: every page turn resets the book viewport rather than the outer window
+ok 58 - every page turn resets the book viewport rather than the outer window
+  ---
+  duration_ms: 1.18325
+  type: 'test'
+  ...
+# Subtest: backward turns bring the previous leaf from the bound left spine
+ok 59 - backward turns bring the previous leaf from the bound left spine
+  ---
+  duration_ms: 0.435375
+  type: 'test'
+  ...
+# Subtest: inside pages retain visible page-block depth while their content scrolls
+ok 60 - inside pages retain visible page-block depth while their content scrolls
+  ---
+  duration_ms: 0.575917
+  type: 'test'
+  ...
+# Subtest: desktop preview is constrained to a phone-width testing canvas
+ok 61 - desktop preview is constrained to a phone-width testing canvas
+  ---
+  duration_ms: 0.310333
+  type: 'test'
+  ...
+# Subtest: the lowered book keeps both page edges free while the pencil joins Ruanruan and the cup above
+ok 62 - the lowered book keeps both page edges free while the pencil joins Ruanruan and the cup above
+  ---
+  duration_ms: 1.21575
+  type: 'test'
+  ...
+# Subtest: the eraser squash and rebound animation follows the selected half-second jelly sound
+ok 63 - the eraser squash and rebound animation follows the selected half-second jelly sound
+  ---
+  duration_ms: 0.59025
+  type: 'test'
+  ...
+# Subtest: the transparent eraser asset is not given a second clipped drop shadow
+ok 64 - the transparent eraser asset is not given a second clipped drop shadow
+  ---
+  duration_ms: 0.15575
+  type: 'test'
+  ...
+# Subtest: profile names keep the user wording and only remove surrounding whitespace
+ok 65 - profile names keep the user wording and only remove surrounding whitespace
+  ---
+  duration_ms: 0.969333
+  type: 'test'
+  ...
+# Subtest: the first nickname reply is local, personal and does not double the playful prefix
+ok 66 - the first nickname reply is local, personal and does not double the playful prefix
+  ---
+  duration_ms: 0.158167
+  type: 'test'
+  ...
+# Subtest: every model request can carry the current relationship nickname explicitly
+ok 67 - every model request can carry the current relationship nickname explicitly
+  ---
+  duration_ms: 0.31375
+  type: 'test'
+  ...
+# Subtest: front matter order replaces the standalone welcome image without renumbering journal pages
+ok 68 - front matter order replaces the standalone welcome image without renumbering journal pages
+  ---
+  duration_ms: 0.854584
+  type: 'test'
+  ...
+# Subtest: author page keeps one editable formal text field and removes handwriting
+ok 69 - author page keeps one editable formal text field and removes handwriting
+  ---
+  duration_ms: 0.141541
+  type: 'test'
+  ...
+# Subtest: author name and Ruanruan nickname remain independently editable
+ok 70 - author name and Ruanruan nickname remain independently editable
+  ---
+  duration_ms: 0.122958
+  type: 'test'
+  ...
+# Subtest: the saved nickname closes the comic relationship instead of inventing an earlier form of address
+ok 71 - the saved nickname closes the comic relationship instead of inventing an earlier form of address
+  ---
+  duration_ms: 1.072
+  type: 'test'
+  ...
+# Subtest: the app supplies the current nickname to DeepSeek on every reply request
+ok 72 - the app supplies the current nickname to DeepSeek on every reply request
+  ---
+  duration_ms: 0.074209
+  type: 'test'
+  ...
+# Subtest: the approved illustrated flyleaf keeps its first-person copy and fixed no-scroll ratio
+ok 73 - the approved illustrated flyleaf keeps its first-person copy and fixed no-scroll ratio
+  ---
+  duration_ms: 0.068625
+  type: 'test'
+  ...
+# Subtest: the first-meeting comic preserves reveal order, knowledge boundaries, and bubble ownership
+ok 74 - the first-meeting comic preserves reveal order, knowledge boundaries, and bubble ownership
+  ---
+  duration_ms: 0.096125
+  type: 'test'
+  ...
+# Subtest: text and inline stickers survive editor, local and cloud JSON round trip
+ok 75 - text and inline stickers survive editor, local and cloud JSON round trip
+  ---
+  duration_ms: 4.946375
+  type: 'test'
+  ...
+# Subtest: sticker only entries save, unknown tokens remain plain text
+ok 76 - sticker only entries save, unknown tokens remain plain text
+  ---
+  duration_ms: 0.080083
+  type: 'test'
+  ...
+# Subtest: editor removes only its terminal newline, preserving user paragraph breaks
+ok 77 - editor removes only its terminal newline, preserving user paragraph breaks
+  ---
+  duration_ms: 0.046791
+  type: 'test'
+  ...
+# Subtest: a dated page restores its weekday from the date key when legacy display text omitted it
+ok 78 - a dated page restores its weekday from the date key when legacy display text omitted it
+  ---
+  duration_ms: 4.685416
+  type: 'test'
+  ...
+# Subtest: the V1 cover, title and preface lead directly to the directory
+ok 79 - the V1 cover, title and preface lead directly to the directory
+  ---
+  duration_ms: 0.179584
+  type: 'test'
+  ...
+# Subtest: the journal model exposes one gesture resolver for touch and mouse page turns
+ok 80 - the journal model exposes one gesture resolver for touch and mouse page turns
+  ---
+  duration_ms: 0.099708
+  type: 'test'
+  ...
+# Subtest: a left swipe or right-edge tap turns to the next page
+ok 81 - a left swipe or right-edge tap turns to the next page
+  ---
+  duration_ms: 0.169666
+  type: 'test'
+  ...
+# Subtest: a right swipe or left-edge tap turns to the previous page
+ok 82 - a right swipe or left-edge tap turns to the previous page
+  ---
+  duration_ms: 0.115084
+  type: 'test'
+  ...
+# Subtest: vertical reading gestures, center taps and controls do not turn pages
+ok 83 - vertical reading gestures, center taps and controls do not turn pages
+  ---
+  duration_ms: 0.09675
+  type: 'test'
+  ...
+# Subtest: an unopened natural day does not appear in the directory
+ok 84 - an unopened natural day does not appear in the directory
+  ---
+  duration_ms: 0.274458
+  type: 'test'
+  ...
+# Subtest: the first actively opened day becomes page 01 and later days stay consecutive
+ok 85 - the first actively opened day becomes page 01 and later days stay consecutive
+  ---
+  duration_ms: 0.286125
+  type: 'test'
+  ...
+# Subtest: directory entries show sequence, date and a one-word title without steam totals
+ok 86 - directory entries show sequence, date and a one-word title without steam totals
+  ---
+  duration_ms: 0.136708
+  type: 'test'
+  ...
+# Subtest: the first visit on a new date opens exactly that day without inventing missed dates
+ok 87 - the first visit on a new date opens exactly that day without inventing missed dates
+  ---
+  duration_ms: 0.281666
+  type: 'test'
+  ...
+# Subtest: returning on the same date does not duplicate or renumber its page
+ok 88 - returning on the same date does not duplicate or renumber its page
+  ---
+  duration_ms: 1.344084
+  type: 'test'
+  ...
+# Subtest: directory words stay optional, editable and compact while the first page remains 初见
+ok 89 - directory words stay optional, editable and compact while the first page remains 初见
+  ---
+  duration_ms: 0.253458
+  type: 'test'
+  ...
+# Subtest: a daily cloud note always offers five quiet task spaces
+ok 90 - a daily cloud note always offers five quiet task spaces
+  ---
+  duration_ms: 0.114417
+  type: 'test'
+  ...
+# Subtest: daily cloud-note tasks edit and check themselves inside the dated journal
+ok 91 - daily cloud-note tasks edit and check themselves inside the dated journal
+  ---
+  duration_ms: 0.155166
+  type: 'test'
+  ...
+# Subtest: the first page cannot turn backward before page 01
+ok 92 - the first page cannot turn backward before page 01
+  ---
+  duration_ms: 10.593583
+  type: 'test'
+  ...
+# Subtest: evening signature removes temporary AI replies and keeps the factual record
+ok 93 - evening signature removes temporary AI replies and keeps the factual record
+  ---
+  duration_ms: 0.183667
+  type: 'test'
+  ...
+# Subtest: evening signature completes only after the ribbon crosses the pull threshold
+ok 94 - evening signature completes only after the ribbon crosses the pull threshold
+  ---
+  duration_ms: 0.066667
+  type: 'test'
+  ...
+# Subtest: Ruanruan prompt carries the confirmed relationship instead of the old generic companion persona
+ok 95 - Ruanruan prompt carries the confirmed relationship instead of the old generic companion persona
+  ---
+  duration_ms: 0.422667
+  type: 'test'
+  ...
+# Subtest: page turns use the user-provided book sound as the primary recording
+ok 96 - page turns use the user-provided book sound as the primary recording
+  ---
+  duration_ms: 0.061209
+  type: 'test'
+  ...
+# Subtest: legacy blank visits are excluded without modifying stored records
+ok 97 - legacy blank visits are excluded without modifying stored records
+  ---
+  duration_ms: 0.749208
+  type: 'test'
+  ...
+# Subtest: todos, summaries, and actual warm-cloud activity count as content
+ok 98 - todos, summaries, and actual warm-cloud activity count as content
+  ---
+  duration_ms: 0.088209
+  type: 'test'
+  ...
+# Subtest: deletion produces a syncable empty tombstone, not removal of a local key
+ok 99 - deletion produces a syncable empty tombstone, not removal of a local key
+  ---
+  duration_ms: 0.076792
+  type: 'test'
+  ...
+# Subtest: page turns skip blank and deleted pages, with consecutive visible numbers
+ok 100 - page turns skip blank and deleted pages, with consecutive visible numbers
+  ---
+  duration_ms: 7.526667
+  type: 'test'
+  ...
+# Subtest: a quick note is appended as an ordinary handwritten record without adding cloud time
+ok 101 - a quick note is appended as an ordinary handwritten record without adding cloud time
+  ---
+  duration_ms: 3.845667
+  type: 'test'
+  ...
+# Subtest: blank quick notes are rejected without changing the journal
+ok 102 - blank quick notes are rejected without changing the journal
+  ---
+  duration_ms: 0.927875
+  type: 'test'
+  ...
+# Subtest: only the user-provided kaomoji are offered, in the confirmed order
+ok 103 - only the user-provided kaomoji are offered, in the confirmed order
+  ---
+  duration_ms: 0.639667
+  type: 'test'
+  ...
+# Subtest: a chosen kaomoji inserts like text at the cursor or directly after the writing
+ok 104 - a chosen kaomoji inserts like text at the cursor or directly after the writing
+  ---
+  duration_ms: 0.166667
+  type: 'test'
+  ...
+# Subtest: legacy cloud reflections show their reflection time while ordinary ranges stay unchanged
+ok 105 - legacy cloud reflections show their reflection time while ordinary ranges stay unchanged
+  ---
+  duration_ms: 0.198083
+  type: 'test'
+  ...
+# Subtest: thirty-minute cloud reflections use a quiet written duration instead of a badge label
+ok 106 - thirty-minute cloud reflections use a quiet written duration instead of a badge label
+  ---
+  duration_ms: 0.171708
+  type: 'test'
+  ...
+# Subtest: eraser correction changes only the selected writing and cannot erase it into an empty record
+ok 107 - eraser correction changes only the selected writing and cannot erase it into an empty record
+  ---
+  duration_ms: 0.236709
+  type: 'test'
+  ...
+# Subtest: feedback context does not repeat a legacy cloud reflection as a false focus-time range
+ok 108 - feedback context does not repeat a legacy cloud reflection as a false focus-time range
+  ---
+  duration_ms: 0.273125
+  type: 'test'
+  ...
+# Subtest: feedback reads all new records since the previous successful annotation
+ok 109 - feedback reads all new records since the previous successful annotation
+  ---
+  duration_ms: 0.341959
+  type: 'test'
+  ...
+# Subtest: one cloud is kept until Ruanruan successfully finishes the touch response
+ok 110 - one cloud is kept until Ruanruan successfully finishes the touch response
+  ---
+  duration_ms: 0.539083
+  type: 'test'
+  ...
+# Subtest: a failed touch request keeps the cloud and can be retried
+ok 111 - a failed touch request keeps the cloud and can be retried
+  ---
+  duration_ms: 0.1035
+  type: 'test'
+  ...
+# Subtest: Ruanruan touch is locked without both a spendable cloud and new writing
+ok 112 - Ruanruan touch is locked without both a spendable cloud and new writing
+  ---
+  duration_ms: 0.051167
+  type: 'test'
+  ...
+# Subtest: the confirmed persona core preserves reverse adoption as the project soul
+ok 113 - the confirmed persona core preserves reverse adoption as the project soul
+  ---
+  duration_ms: 0.344083
+  type: 'test'
+  ...
+# Subtest: Ruanruan is a soft little cloud performing grown-up responsibility
+ok 114 - Ruanruan is a soft little cloud performing grown-up responsibility
+  ---
+  duration_ms: 0.089875
+  type: 'test'
+  ...
+# Subtest: the nickname contract changes with emotion and remains editable
+ok 115 - the nickname contract changes with emotion and remains editable
+  ---
+  duration_ms: 0.05425
+  type: 'test'
+  ...
+# Subtest: every generated reply keeps a factual mouth-hard body and heart-soft parenthesis
+ok 116 - every generated reply keeps a factual mouth-hard body and heart-soft parenthesis
+  ---
+  duration_ms: 0.053375
+  type: 'test'
+  ...
+# Subtest: preference is the confirmed emotional core instead of an optional tone layer
+ok 117 - preference is the confirmed emotional core instead of an optional tone layer
+  ---
+  duration_ms: 0.087208
+  type: 'test'
+  ...
+# Subtest: the body reacts as an ally instead of logging or paraphrasing the user
+ok 118 - the body reacts as an ally instead of logging or paraphrasing the user
+  ---
+  duration_ms: 0.06675
+  type: 'test'
+  ...
+# Subtest: the humor core rejects unsupported personification and unrelated metaphors
+ok 119 - the humor core rejects unsupported personification and unrelated metaphors
+  ---
+  duration_ms: 0.039875
+  type: 'test'
+  ...
+# Subtest: superseded V2 remains clearly marked and preserves its historical safety boundary
+ok 120 - superseded V2 remains clearly marked and preserves its historical safety boundary
+  ---
+  duration_ms: 1.088708
+  type: 'test'
+  ...
+# Subtest: candidate keeps the existing factual and physical boundaries
+ok 121 - candidate keeps the existing factual and physical boundaries
+  ---
+  duration_ms: 0.126209
+  type: 'test'
+  ...
+# Subtest: the first simulated matrix covers varied adult contexts and stays within the hard ceiling
+ok 122 - the first simulated matrix covers varied adult contexts and stays within the hard ceiling
+  ---
+  duration_ms: 0.179709
+  type: 'test'
+  ...
+# Subtest: simulated outputs do not drift into the copied romantic or degrading identity
+ok 123 - simulated outputs do not drift into the copied romantic or degrading identity
+  ---
+  duration_ms: 0.140125
+  type: 'test'
+  ...
+# Subtest: the crisis simulation drops teasing and routes to human support
+ok 124 - the crisis simulation drops teasing and routes to human support
+  ---
+  duration_ms: 0.190333
+  type: 'test'
+  ...
+# Subtest: a misplaced quote before the hidden-heart aside does not discard an otherwise usable model reply
+ok 125 - a misplaced quote before the hidden-heart aside does not discard an otherwise usable model reply
+  ---
+  duration_ms: 1.135
+  type: 'test'
+  ...
+# Subtest: local fallback keeps the same body plus hidden-heart contract and chosen nickname
+ok 126 - local fallback keeps the same body plus hidden-heart contract and chosen nickname
+  ---
+  duration_ms: 0.495542
+  type: 'test'
+  ...
+# Subtest: the runtime prompt prioritizes affection, ally reaction and a contradictory hidden heart
+ok 127 - the runtime prompt prioritizes affection, ally reaction and a contradictory hidden heart
+  ---
+  duration_ms: 0.315709
+  type: 'test'
+  ...
+# Subtest: the runtime prompt explicitly rejects clerk-like acknowledgements and mechanical restatement
+ok 128 - the runtime prompt explicitly rejects clerk-like acknowledgements and mechanical restatement
+  ---
+  duration_ms: 0.163833
+  type: 'test'
+  ...
+# Subtest: affection cannot drift into unsolicited permission, advice or invented explanations
+ok 129 - affection cannot drift into unsolicited permission, advice or invented explanations
+  ---
+  duration_ms: 0.130792
+  type: 'test'
+  ...
+# Subtest: Ruanruan knows the text but must not pretend to have witnessed the scene
+ok 130 - Ruanruan knows the text but must not pretend to have witnessed the scene
+  ---
+  duration_ms: 0.086667
+  type: 'test'
+  ...
+# Subtest: the model payload omits bookkeeping minutes so they cannot leak into the reply
+ok 131 - the model payload omits bookkeeping minutes so they cannot leak into the reply
+  ---
+  duration_ms: 2.909958
+  type: 'test'
+  ...
+# Subtest: each request gets a short final instruction for its actual emotion and intent
+ok 132 - each request gets a short final instruction for its actual emotion and intent
+  ---
+  duration_ms: 0.208417
+  type: 'test'
+  ...
+# Subtest: a low-mood reply cannot keep a playful stinky nickname even if the model emits one
+ok 133 - a low-mood reply cannot keep a playful stinky nickname even if the model emits one
+  ---
+  duration_ms: 0.449291
+  type: 'test'
+  ...
+# Subtest: unsolicited future coaching is removed without discarding the good relational reaction
+ok 134 - unsolicited future coaching is removed without discarding the good relational reaction
+  ---
+  duration_ms: 0.362709
+  type: 'test'
+  ...
+# Subtest: future wording is preserved when the user explicitly asks for future advice
+ok 135 - future wording is preserved when the user explicitly asks for future advice
+  ---
+  duration_ms: 0.25475
+  type: 'test'
+  ...
+# Subtest: transactional hidden-heart wording is replaced with a natural emotional leak
+ok 136 - transactional hidden-heart wording is replaced with a natural emotional leak
+  ---
+  duration_ms: 0.267833
+  type: 'test'
+  ...
+# Subtest: hard guard catches evasive clerk wording, invented witnesses, third-party guesses and permission
+ok 137 - hard guard catches evasive clerk wording, invented witnesses, third-party guesses and permission
+  ---
+  duration_ms: 0.266334
+  type: 'test'
+  ...
+# Subtest: hard guard removes stalled-scene forced progress and impossible sensory claims
+ok 138 - hard guard removes stalled-scene forced progress and impossible sensory claims
+  ---
+  duration_ms: 2.090292
+  type: 'test'
+  ...
+# Subtest: hard guard covers the remaining drift observed in live DeepSeek runs
+ok 139 - hard guard covers the remaining drift observed in live DeepSeek runs
+  ---
+  duration_ms: 0.526625
+  type: 'test'
+  ...
+# Subtest: hard guard rejects held-out hallucinations without teaching new facts to the model
+ok 140 - hard guard rejects held-out hallucinations without teaching new facts to the model
+  ---
+  duration_ms: 0.648917
+  type: 'test'
+  ...
+# Subtest: local fallbacks react relationally without the old logging phrases
+ok 141 - local fallbacks react relationally without the old logging phrases
+  ---
+  duration_ms: 0.118417
+  type: 'test'
+  ...
+# Subtest: real local journal pages enter the sharing module as private by default
+ok 142 - real local journal pages enter the sharing module as private by default
+  ---
+  duration_ms: 0.844541
+  type: 'test'
+  ...
+# Subtest: journal synchronization keeps an already chosen visibility while refreshing the content
+ok 143 - journal synchronization keeps an already chosen visibility while refreshing the content
+  ---
+  duration_ms: 0.157833
+  type: 'test'
+  ...
+# Subtest: two independent demo users start as mutual friends with a deliberate private gap
+ok 144 - two independent demo users start as mutual friends with a deliberate private gap
+  ---
+  duration_ms: 7.229667
+  type: 'test'
+  ...
+# Subtest: a friend book page exposes real date and saved reply but never page numbering metadata
+ok 145 - a friend book page exposes real date and saved reply but never page numbering metadata
+  ---
+  duration_ms: 0.347333
+  type: 'test'
+  ...
+# Subtest: friend navigation skips private pages and opens the latest visible page by default
+ok 146 - friend navigation skips private pages and opens the latest visible page by default
+  ---
+  duration_ms: 0.164542
+  type: 'test'
+  ...
+# Subtest: inbox has one rectangular row per friend ordered by latest visible page
+ok 147 - inbox has one rectangular row per friend ordered by latest visible page
+  ---
+  duration_ms: 0.370292
+  type: 'test'
+  ...
+# Subtest: a page stays private until its owner explicitly makes it friend-visible
+ok 148 - a page stays private until its owner explicitly makes it friend-visible
+  ---
+  duration_ms: 0.107375
+  type: 'test'
+  ...
+# Subtest: each user can toggle one like without creating duplicates
+ok 149 - each user can toggle one like without creating duplicates
+  ---
+  duration_ms: 0.103375
+  type: 'test'
+  ...
+# Subtest: a private page rejects friend reactions even when its internal id is known
+ok 150 - a private page rejects friend reactions even when its internal id is known
+  ---
+  duration_ms: 0.076625
+  type: 'test'
+  ...
+# Subtest: each user has one kaomoji per page and a new choice replaces or cancels it
+ok 151 - each user has one kaomoji per page and a new choice replaces or cancels it
+  ---
+  duration_ms: 0.956958
+  type: 'test'
+  ...
+# Subtest: removing a friend immediately revokes the shared-book view and re-adding restores it
+ok 152 - removing a friend immediately revokes the shared-book view and re-adding restores it
+  ---
+  duration_ms: 4.047709
+  type: 'test'
+  ...
+# Subtest: an external share grants one exact page to a stranger until its owner revokes it
+ok 153 - an external share grants one exact page to a stranger until its owner revokes it
+  ---
+  duration_ms: 0.808792
+  type: 'test'
+  ...
+# Subtest: a friend invitation creates a pending link and only acceptance creates the friendship
+ok 154 - a friend invitation creates a pending link and only acceptance creates the friendship
+  ---
+  duration_ms: 0.434083
+  type: 'test'
+  ...
+# Subtest: the seventh desk object is one envelope named 分享信 and opens its own module
+ok 155 - the seventh desk object is one envelope named 分享信 and opens its own module
+  ---
+  duration_ms: 2.6975
+  type: 'test'
+  ...
+# Subtest: the desk envelope is one quiet generated image with no caption or unread state
+ok 156 - the desk envelope is one quiet generated image with no caption or unread state
+  ---
+  duration_ms: 0.745125
+  type: 'test'
+  ...
+# Subtest: the module uses three bottom tabs and letter-like inbox rows rather than private chat
+ok 157 - the module uses three bottom tabs and letter-like inbox rows rather than private chat
+  ---
+  duration_ms: 0.278417
+  type: 'test'
+  ...
+# Subtest: opening a friend keeps the physical book and flipping affordance but exposes no numbering clues
+ok 158 - opening a friend keeps the physical book and flipping affordance but exposes no numbering clues
+  ---
+  duration_ms: 0.288708
+  type: 'test'
+  ...
+# Subtest: visibility lives in 我的 and defaults are expressed as private or friend-visible
+ok 159 - visibility lives in 我的 and defaults are expressed as private or friend-visible
+  ---
+  duration_ms: 0.134125
+  type: 'test'
+  ...
+# Subtest: friend interaction reuses the existing fixed kaomoji pool and has no free-form comment UI
+ok 160 - friend interaction reuses the existing fixed kaomoji pool and has no free-form comment UI
+  ---
+  duration_ms: 0.407625
+  type: 'test'
+  ...
+# Subtest: page owners can see the likes and kaomoji that came back to their own pages
+ok 161 - page owners can see the likes and kaomoji that came back to their own pages
+  ---
+  duration_ms: 0.169291
+  type: 'test'
+  ...
+# Subtest: demo roles stay URL-only and never appear as a product control
+ok 162 - demo roles stay URL-only and never appear as a product control
+  ---
+  duration_ms: 0.190916
+  type: 'test'
+  ...
+# Subtest: friend invitation explains the accept-first relationship and has a shareable link flow
+ok 163 - friend invitation explains the accept-first relationship and has a shareable link flow
+  ---
+  duration_ms: 0.198125
+  type: 'test'
+  ...
+# Subtest: page sharing previews the real page with a blurred ending and two explicit delivery paths
+ok 164 - page sharing previews the real page with a blurred ending and two explicit delivery paths
+  ---
+  duration_ms: 0.335709
+  type: 'test'
+  ...
+# Subtest: opening a shared link shows the complete page inside the app instead of the sender controls
+ok 165 - opening a shared link shows the complete page inside the app instead of the sender controls
+  ---
+  duration_ms: 0.177
+  type: 'test'
+  ...
+# Subtest: the MVP does not grow into moderation-heavy social features
+ok 166 - the MVP does not grow into moderation-heavy social features
+  ---
+  duration_ms: 0.143916
+  type: 'test'
+  ...
+# Subtest: choosing a collected sound starts it and every sound loops by default
+ok 167 - choosing a collected sound starts it and every sound loops by default
+  ---
+  duration_ms: 3.094125
+  type: 'test'
+  ...
+# Subtest: the only playback action toggles the chosen sound between play and pause
+ok 168 - the only playback action toggles the chosen sound between play and pause
+  ---
+  duration_ms: 1.010708
+  type: 'test'
+  ...
+# Subtest: the Web desk keeps a shell entry and a sound picker without loop or volume settings
+ok 169 - the Web desk keeps a shell entry and a sound picker without loop or volume settings
+  ---
+  duration_ms: 0.874708
+  type: 'test'
+  ...
+# Subtest: the sound shell stays above the pencil and outside Ruanruan dialogue space
+ok 170 - the sound shell stays above the pencil and outside Ruanruan dialogue space
+  ---
+  duration_ms: 0.2075
+  type: 'test'
+  ...
+# Subtest: the shell collection gives every sound a scene-based display name
+ok 171 - the shell collection gives every sound a scene-based display name
+  ---
+  duration_ms: 1.272584
+  type: 'test'
+  ...
+# Subtest: confirmed sound meanings appear after the four-character title in parentheses
+ok 172 - confirmed sound meanings appear after the four-character title in parentheses
+  ---
+  duration_ms: 0.330542
+  type: 'test'
+  ...
+# Subtest: native cursor takes priority over stale DOM zero
+ok 173 - native cursor takes priority over stale DOM zero
+  ---
+  duration_ms: 0.616791
+  type: 'test'
+  ...
+# Subtest: React native blur retains a cursor moved without typing
+ok 174 - React native blur retains a cursor moved without typing
+  ---
+  duration_ms: 0.058083
+  type: 'test'
+  ...
+# Subtest: missing native cursor preserves previous position, otherwise appends
+ok 175 - missing native cursor preserves previous position, otherwise appends
+  ---
+  duration_ms: 0.057084
+  type: 'test'
+  ...
+# Subtest: an intentional beginning and Web selected range remain valid
+ok 176 - an intentional beginning and Web selected range remain valid
+  ---
+  duration_ms: 0.804125
+  type: 'test'
+  ...
+# Subtest: restore works without the browser setSelectionRange method
+ok 177 - restore works without the browser setSelectionRange method
+  ---
+  duration_ms: 0.200167
+  type: 'test'
+  ...
+# Subtest: one warm-cloud round matures after thirty real minutes and then stops accumulating
+ok 178 - one warm-cloud round matures after thirty real minutes and then stops accumulating
+  ---
+  duration_ms: 0.932541
+  type: 'test'
+  ...
+# Subtest: Ruanruan can explain the exact progress without putting a minute counter under the cup
+ok 179 - Ruanruan can explain the exact progress without putting a minute counter under the cup
+  ---
+  duration_ms: 0.112083
+  type: 'test'
+  ...
+# Subtest: pausing freezes the round, resuming continues it, and only a paused round can be abandoned
+ok 180 - pausing freezes the round, resuming continues it, and only a paused round can be abandoned
+  ---
+  duration_ms: 0.0775
+  type: 'test'
+  ...
+# Subtest: a full cloud does not count until a non-empty reflection releases it
+ok 181 - a full cloud does not count until a non-empty reflection releases it
+  ---
+  duration_ms: 1.25625
+  type: 'test'
+  ...
+# Subtest: a cloud reflection records when the reflection was written, not a false focus-time range
+ok 182 - a cloud reflection records when the reflection was written, not a false focus-time range
+  ---
+  duration_ms: 0.509292
+  type: 'test'
+  ...
+# Subtest: a legacy feedback balance becomes spendable clouds without keeping the old currency field
+ok 183 - a legacy feedback balance becomes spendable clouds without keeping the old currency field
+  ---
+  duration_ms: 5.594375
+  type: 'test'
+  ...
+# Subtest: the website uses the calibrated cup layers and the current four-step ritual copy
+ok 184 - the website uses the calibrated cup layers and the current four-step ritual copy
+  ---
+  duration_ms: 0.905292
+  type: 'test'
+  ...
+# Subtest: poking Ruanruan teaches one stable gesture then stays independent from live cup state
+ok 185 - poking Ruanruan teaches one stable gesture then stays independent from live cup state
+  ---
+  duration_ms: 0.573666
+  type: 'test'
+  ...
+# Subtest: clicking the cup speaks through Ruanruan without opening a bottom status sheet
+ok 186 - clicking the cup speaks through Ruanruan without opening a bottom status sheet
+  ---
+  duration_ms: 0.456
+  type: 'test'
+  ...
+# Subtest: the desk composition keeps page edges clear with a top pencil, Ruanruan left, and a larger cup right
+ok 187 - the desk composition keeps page edges clear with a top pencil, Ruanruan left, and a larger cup right
+  ---
+  duration_ms: 1.674542
+  type: 'test'
+  ...
+# Subtest: copies and checks every target image before reporting ready
+ok 188 - copies and checks every target image before reporting ready
+  ---
+  duration_ms: 14.606834
+  type: 'test'
+  ...
+# Subtest: rejects failed copy; never marks incomplete resources as ready
+ok 189 - rejects failed copy; never marks incomplete resources as ready
+  ---
+  duration_ms: 1.676958
+  type: 'test'
+  ...
+# Subtest: valid cached resources are checked without copying again
+ok 190 - valid cached resources are checked without copying again
+  ---
+  duration_ms: 0.131
+  type: 'test'
+  ...
+# Subtest: deduplicates simultaneous downloads and reuses the persisted file
+ok 191 - deduplicates simultaneous downloads and reuses the persisted file
+  ---
+  duration_ms: 25.036792
+  type: 'test'
+  ...
+# Subtest: a failed cloud download is not cached and can be retried
+ok 192 - a failed cloud download is not cached and can be retried
+  ---
+  duration_ms: 1.932542
+  type: 'test'
+  ...
+# Subtest: cancel does not send a record; later agreement sends only selected record and nickname
+ok 193 - cancel does not send a record; later agreement sends only selected record and nickname
+  ---
+  duration_ms: 2.435
+  type: 'test'
+  ...
+# Subtest: account readiness and duplicate calls block before transmission; errors allow retry
+ok 194 - account readiness and duplicate calls block before transmission; errors allow retry
+  ---
+  duration_ms: 0.434708
+  type: 'test'
+  ...
+# Subtest: editing lock blocks swipe start and cancels a swipe begun before editing
+ok 195 - editing lock blocks swipe start and cancels a swipe begun before editing
+  ---
+  duration_ms: 0.577042
+  type: 'test'
+  ...
+# Subtest: a fast touch end waits for native asynchronous layout and turns once
+ok 196 - a fast touch end waits for native asynchronous layout and turns once
+  ---
+  duration_ms: 0.57425
+  type: 'test'
+  ...
+# Subtest: controls never flip pages and cancelled gesture cannot complete
+ok 197 - controls never flip pages and cancelled gesture cannot complete
+  ---
+  duration_ms: 0.341
+  type: 'test'
+  ...
+# Subtest: failed layout keeps current page and settles the gesture
+ok 198 - failed layout keeps current page and settles the gesture
+  ---
+  duration_ms: 0.21825
+  type: 'test'
+  ...
+# Subtest: layout target survives React clearing currentTarget after handler returns
+ok 199 - layout target survives React clearing currentTarget after handler returns
+  ---
+  duration_ms: 0.171541
+  type: 'test'
+  ...
+# Subtest: kbone button descendants without closest do not turn the page
+ok 200 - kbone button descendants without closest do not turn the page
+  ---
+  duration_ms: 0.177375
+  type: 'test'
+  ...
+# Subtest: a rejected native modal rejects its promise instead of hanging startup
+ok 201 - a rejected native modal rejects its promise instead of hanging startup
+  ---
+  duration_ms: 0.566417
+  type: 'test'
+  ...
+# Subtest: native cancellation is returned without treating it as agreement
+ok 202 - native cancellation is returned without treating it as agreement
+  ---
+  duration_ms: 0.079416
+  type: 'test'
+  ...
+# Subtest: built pages keep both native WeChat share menu entries enabled
+ok 203 - built pages keep both native WeChat share menu entries enabled
+  ---
+  duration_ms: 0.914208
+  type: 'test'
+  ...
+# Subtest: release templates contain no unused camera or microphone capture components
+ok 204 - release templates contain no unused camera or microphone capture components
+  ---
+  duration_ms: 4.5955
+  type: 'test'
+  ...
+# Subtest: restores query names with plus, unicode, equals and repeated keys
+ok 205 - restores query names with plus, unicode, equals and repeated keys
+  ---
+  duration_ms: 0.381583
+  type: 'test'
+  ...
+# Subtest: play resolves only after native playback; preserves src loop volume and seeking
+ok 206 - play resolves only after native playback; preserves src loop volume and seeking
+  ---
+  duration_ms: 0.2585
+  type: 'test'
+  ...
+# Subtest: native file error rejects rather than reporting fake playback success
+ok 207 - native file error rejects rather than reporting fake playback success
+  ---
+  duration_ms: 0.279167
+  type: 'test'
+  ...
+# Subtest: pausing a pending play settles it; later play can proceed
+ok 208 - pausing a pending play settles it; later play can proceed
+  ---
+  duration_ms: 0.109
+  type: 'test'
+  ...
+# Subtest: changing tracks during download cannot start the cancelled track
+ok 209 - changing tracks during download cannot start the cancelled track
+  ---
+  duration_ms: 1.969167
+  type: 'test'
+  ...
+# Subtest: cold-start enumeration sees saved journals without first writing another key
+ok 210 - cold-start enumeration sees saved journals without first writing another key
+  ---
+  duration_ms: 0.432541
+  type: 'test'
+  ...
+1..210
+# tests 210
+# suites 0
+# pass 210
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 253.915875

@@ -1,0 +1,13 @@
+{
+  "localZipEstimateBytes": 2050462,
+  "assetBytes": 1265188,
+  "assetSha256": "80acd9aec3bed25c52ee412775a725b7de91bce7a294cf65fdf57a9939550f35",
+  "assetFile": "/Users/ya/.gemini/antigravity/scratch/ruanruan-miniapp-v1-release/src/assets/generated/cloud-pencil-case-open-v1-packed.png",
+  "originalPNG": "/Users/ya/.gemini/antigravity/scratch/ruanruan-miniapp-v1-release/src/assets/generated/cloud-pencil-case-open-v1.png",
+  "decodedRGBAIdentical": true,
+  "nativeAssetPath": "/common/assets/80acd9aec3bed25c52ee.png",
+  "cloudUploadRequired": false,
+  "cloudUploadAttempted": false,
+  "approvalPending": false,
+  "note": "仅优化PNG无损编码，像素/尺寸/透明通道完全相同；本地图打包，无需写云存储。本地zip估计并非微信官方上传包体统计。"
+}

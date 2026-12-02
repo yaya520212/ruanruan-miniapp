@@ -1,0 +1,246 @@
+/* One book-width tray. Artwork owns materials; live controls own all behavior. */
+.desk-storage-row {
+  position: absolute;
+  left: 0;
+  bottom: calc(100% + 18px);
+  width: 100%;
+  height: calc(var(--book-width) * 0.39);
+  pointer-events: none;
+}
+.cloud-pencil-case {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 74%;
+  height: calc(var(--book-width) * 0.348);
+}
+.cloud-pencil-case-art {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 10px;
+  pointer-events: none;
+  filter: drop-shadow(0 5px 5px rgba(63, 109, 117, 0.12));
+}
+.cloud-pencil-case-art > img {
+  position: absolute;
+  left: -7.16%;
+  top: -11.8%;
+  width: 114.45%;
+  height: 121.67%;
+  display: block;
+  pointer-events: none;
+}
+.cloud-pencil-case .daily-todo-tool {
+  left: 5%;
+  right: auto;
+  top: 45%;
+  bottom: auto;
+  width: 29%;
+  height: 24%;
+  transform: none;
+  z-index: 3;
+}
+.square-todo-paper {
+  position: absolute;
+  top: 0;
+  left: 13%;
+  width: 74%;
+  height: 100%;
+  display: block;
+  border: 1px solid rgba(117, 155, 162, 0.25);
+  border-radius: 2px 2px 6px 2px;
+  background: linear-gradient(135deg, #f9fcf5, #e0edf0);
+  box-shadow: 0 2px 0 #bfd9dd, 0 4px 0 #e2eeed, 0 5px 3px rgba(86, 117, 122, 0.22);
+}
+.square-todo-paper::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 8px;
+  height: 8px;
+  background: linear-gradient(135deg, #c5dfe2 48%, #fff9dc 50%);
+  border-radius: 5px 0 4px 0;
+}
+.square-todo-paper b {
+  position: absolute;
+  left: 12%;
+  width: 7%;
+  height: 11%;
+  border: 1px solid #acc3c5;
+  border-radius: 1px;
+}
+.square-todo-paper b:nth-child(1) { top: 25%; }
+.square-todo-paper b:nth-child(2) { top: 45%; }
+.square-todo-paper b:nth-child(3) { top: 65%; }
+.cloud-pencil-case .daily-todo-tool span,
+.cloud-pencil-case .daily-todo-tool small {
+  left: 32%;
+  color: #5d7b80;
+  font-family: var(--font-user-ink);
+  letter-spacing: 0;
+}
+.cloud-pencil-case .daily-todo-tool span { top: 16%; font-size: 8px; }
+.cloud-pencil-case .daily-todo-tool small { top: 50%; font-size: 8px; }
+.cloud-pencil-case .sound-shell-tool {
+  left: 37%;
+  top: 43%;
+  bottom: auto;
+  width: 27%;
+  height: 30%;
+  transform: none;
+  z-index: 3;
+}
+.cloud-pencil-case .sound-shell-tool > img {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: none;
+  filter: drop-shadow(0 2px 2px rgba(80, 106, 111, 0.16));
+}
+.cloud-pencil-case .sound-shell-waves { right: 0; top: -6px; transform: scale(0.6); }
+.cloud-pencil-case .eraser-companion {
+  left: 68%;
+  top: 43%;
+  bottom: auto;
+  width: 28%;
+  height: 30%;
+  z-index: 4;
+}
+.cloud-pencil-case .ruanruan-eraser-tool {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.cloud-pencil-case .ruanruan-eraser-tool img {
+  position: absolute;
+  inset: 9% 0;
+  width: 100%;
+  height: 82%;
+  object-fit: contain;
+  transform: rotate(-12deg);
+  filter: drop-shadow(0 -0.5px 0 rgba(116, 106, 88, 0.24));
+}
+.cloud-pencil-case .ai-pencil-tool {
+  left: 5%;
+  top: 66%;
+  bottom: auto;
+  width: 91%;
+  height: 28%;
+  z-index: 3;
+  transform: none;
+}
+.cloud-pencil-case .ai-pencil-tool img {
+  width: 74%;
+  height: auto;
+  transform: translate(-50%, -50%) rotate(39.4deg);
+  filter: drop-shadow(0 -0.5px 0 rgba(92, 108, 108, 0.25));
+}
+.cloud-pencil-case .pencil-cloud-balance {
+  top: 2px;
+  right: 1%;
+  min-width: 18px;
+  padding: 2px 4px;
+  font-size: 8px;
+}
+.desk-storage-row .warm-cloud-cup-companion {
+  left: 77%;
+  right: auto;
+  bottom: 0;
+  width: 23%;
+  height: calc(var(--book-width) * 0.23 * 0.78);
+}
+.desk-storage-row .warm-cloud-cup-tool {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.desk-storage-row .warm-cloud-cup-base,
+.desk-storage-row .warm-cloud-ready-layer {
+  left: -39.83%;
+  top: -116.17%;
+  width: 179.66%;
+  height: 233.08%;
+  transform: none;
+  filter: drop-shadow(0 4px 4px rgba(58, 90, 96, 0.13));
+}
+.desk-storage-row .warm-cloud-count {
+  right: 9%;
+  bottom: -13px;
+  min-width: 24px;
+  border: 0;
+  padding: 2px 5px;
+  font-size: 8px;
+  box-shadow: none;
+}
+.desk-storage-row .warm-cloud-vapor {
+  left: 25%;
+  top: -20%;
+  width: 35%;
+  height: 50%;
+  transform: scale(0.65);
+  transform-origin: bottom center;
+}
+/* The short-lived dialog appears above the lid so the filled tray stays legible. */
+.cloud-pencil-case .eraser-cloud-dialog,
+.cloud-pencil-case .eraser-companion.is-cup .eraser-cloud-dialog,
+.cloud-pencil-case .eraser-companion.is-pencil .eraser-cloud-dialog {
+  left: auto;
+  right: -35%;
+  top: auto;
+  bottom: calc(100% + 26px);
+  width: min(210px, calc(var(--book-width) * 0.77));
+  min-height: 0;
+  padding: 10px 14px;
+  border-radius: 22px;
+  font: 12px/1.5 var(--font-user-ink);
+  transform-origin: 75% 100%;
+}
+.cloud-pencil-case .eraser-cloud-dialog::after {
+  left: auto;
+  right: 22px;
+  top: auto;
+  bottom: -5px;
+  width: 14px;
+  height: 14px;
+  box-shadow: none;
+}
+@keyframes storage-cloud-release {
+  0% { opacity: 1; transform: translateY(0) scale(1); }
+  100% { opacity: 0; transform: translateY(-55px) scale(1.1); }
+}
+.desk-storage-row .warm-cloud-cup-companion.is-releasing .warm-cloud-ready-layer {
+  animation: storage-cloud-release 1050ms ease-out both;
+}
+.cloud-pencil-case .daily-todo-tool span {
+  left: 30%;
+  white-space: nowrap;
+  font-size: clamp(6px, 2vw, 8px);
+}
+@media (max-height: 640px) {
+  .cloud-pencil-case .eraser-cloud-dialog,
+  .cloud-pencil-case .eraser-companion.is-cup .eraser-cloud-dialog,
+  .cloud-pencil-case .eraser-companion.is-pencil .eraser-cloud-dialog {
+    top: calc(var(--book-width) * -0.15);
+    bottom: auto;
+  }
+}
+
+/* Fitted seats follow the existing cavities; their shadows stay inside the slots. */
+.cloud-pencil-case .ai-pencil-tool::before {
+  content: '';
+  position: absolute;
+  inset: 20% 3%;
+  border-radius: 9px;
+  background: rgba(164, 159, 140, 0.08);
+  box-shadow: inset 0 1.5px 2px rgba(105, 103, 87, 0.23), inset 0 -1px 1px rgba(255, 255, 249, 0.9);
+  pointer-events: none;
+}
+.cloud-pencil-case .ruanruan-eraser-tool img.eraser-fitted-seat {
+  transform: rotate(-12deg) scale(1.06) translateY(0.7px);
+  filter: brightness(0.42) saturate(0.25) blur(0.5px);
+  opacity: 0.24;
+  pointer-events: none;
+}

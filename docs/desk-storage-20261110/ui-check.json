@@ -1,0 +1,276 @@
+{
+  "sizes": [
+    {
+      "width": 320,
+      "height": 568,
+      "book": {
+        "left": 25.046875,
+        "right": 294.953125,
+        "top": 129.03562927246094,
+        "bottom": 537.9887542724609,
+        "width": 269.90625,
+        "height": 408.953125
+      },
+      "row": {
+        "left": 25.046875,
+        "right": 294.953125,
+        "top": 5.7700042724609375,
+        "bottom": 111.03562927246094,
+        "width": 269.90625,
+        "height": 105.265625
+      },
+      "box": {
+        "left": 25.046875,
+        "right": 224.765625,
+        "top": 17.113754272460938,
+        "bottom": 111.03562927246094,
+        "width": 199.71875,
+        "height": 93.921875
+      },
+      "cup": {
+        "left": 232.859375,
+        "right": 294.9375,
+        "top": 62.61375427246094,
+        "bottom": 111.03562927246094,
+        "width": 62.078125,
+        "height": 48.421875
+      },
+      "controls": [
+        {
+          "selector": ".daily-todo-tool",
+          "left": 35.03125,
+          "right": 92.9375,
+          "top": 59.36375427246094,
+          "bottom": 81.89500427246094,
+          "width": 57.90625,
+          "height": 22.53125,
+          "hit": true
+        },
+        {
+          "selector": ".sound-shell-tool",
+          "left": 98.9375,
+          "right": 152.859375,
+          "top": 57.48875427246094,
+          "bottom": 85.66062927246094,
+          "width": 53.921875,
+          "height": 28.171875,
+          "hit": true
+        },
+        {
+          "selector": ".ruanruan-eraser-tool",
+          "left": 160.84375,
+          "right": 216.75,
+          "top": 57.48875427246094,
+          "bottom": 85.66062927246094,
+          "width": 55.90625,
+          "height": 28.171875,
+          "hit": true
+        },
+        {
+          "selector": ".ai-pencil-tool",
+          "left": 35.03125,
+          "right": 216.765625,
+          "top": 79.09812927246094,
+          "bottom": 105.39500427246094,
+          "width": 181.734375,
+          "height": 26.296875,
+          "hit": true
+        },
+        {
+          "selector": ".warm-cloud-cup-tool",
+          "left": 232.859375,
+          "right": 294.9375,
+          "top": 62.61375427246094,
+          "bottom": 111.03562927246094,
+          "width": 62.078125,
+          "height": 48.421875,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "book": {
+        "left": 27.296875,
+        "right": 362.6875,
+        "top": 287.90625,
+        "bottom": 796.078125,
+        "width": 335.390625,
+        "height": 508.171875
+      },
+      "row": {
+        "left": 27.296875,
+        "right": 362.6875,
+        "top": 139.109375,
+        "bottom": 269.90625,
+        "width": 335.390625,
+        "height": 130.796875
+      },
+      "box": {
+        "left": 27.296875,
+        "right": 275.484375,
+        "top": 153.1875,
+        "bottom": 269.90625,
+        "width": 248.1875,
+        "height": 116.71875
+      },
+      "cup": {
+        "left": 285.546875,
+        "right": 362.671875,
+        "top": 209.75,
+        "bottom": 269.90625,
+        "width": 77.125,
+        "height": 60.15625
+      },
+      "controls": [
+        {
+          "selector": ".daily-todo-tool",
+          "left": 39.703125,
+          "right": 111.671875,
+          "top": 205.703125,
+          "bottom": 233.703125,
+          "width": 71.96875,
+          "height": 28,
+          "hit": true
+        },
+        {
+          "selector": ".sound-shell-tool",
+          "left": 119.125,
+          "right": 186.125,
+          "top": 203.375,
+          "bottom": 238.390625,
+          "width": 67,
+          "height": 35.015625,
+          "hit": true
+        },
+        {
+          "selector": ".ruanruan-eraser-tool",
+          "left": 196.0625,
+          "right": 265.546875,
+          "top": 203.375,
+          "bottom": 238.390625,
+          "width": 69.484375,
+          "height": 35.015625,
+          "hit": true
+        },
+        {
+          "selector": ".ai-pencil-tool",
+          "left": 39.703125,
+          "right": 265.546875,
+          "top": 230.21875,
+          "bottom": 262.890625,
+          "width": 225.84375,
+          "height": 32.671875,
+          "hit": true
+        },
+        {
+          "selector": ".warm-cloud-cup-tool",
+          "left": 285.546875,
+          "right": 362.671875,
+          "top": 209.75,
+          "bottom": 269.90625,
+          "width": 77.125,
+          "height": 60.15625,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "book": {
+        "left": 35,
+        "right": 395,
+        "top": 313.5,
+        "bottom": 858.5,
+        "width": 360,
+        "height": 545
+      },
+      "row": {
+        "left": 35,
+        "right": 395,
+        "top": 155.109375,
+        "bottom": 295.5,
+        "width": 360,
+        "height": 140.390625
+      },
+      "box": {
+        "left": 35,
+        "right": 301.390625,
+        "top": 170.234375,
+        "bottom": 295.5,
+        "width": 266.390625,
+        "height": 125.265625
+      },
+      "cup": {
+        "left": 312.1875,
+        "right": 394.984375,
+        "top": 230.921875,
+        "bottom": 295.5,
+        "width": 82.796875,
+        "height": 64.578125
+      },
+      "controls": [
+        {
+          "selector": ".daily-todo-tool",
+          "left": 48.3125,
+          "right": 125.5625,
+          "top": 226.59375,
+          "bottom": 256.65625,
+          "width": 77.25,
+          "height": 30.0625,
+          "hit": true
+        },
+        {
+          "selector": ".sound-shell-tool",
+          "left": 133.5625,
+          "right": 205.484375,
+          "top": 224.09375,
+          "bottom": 261.671875,
+          "width": 71.921875,
+          "height": 37.578125,
+          "hit": true
+        },
+        {
+          "selector": ".ruanruan-eraser-tool",
+          "left": 216.140625,
+          "right": 290.71875,
+          "top": 224.09375,
+          "bottom": 261.671875,
+          "width": 74.578125,
+          "height": 37.578125,
+          "hit": true
+        },
+        {
+          "selector": ".ai-pencil-tool",
+          "left": 48.3125,
+          "right": 290.71875,
+          "top": 252.90625,
+          "bottom": 287.96875,
+          "width": 242.40625,
+          "height": 35.0625,
+          "hit": true
+        },
+        {
+          "selector": ".warm-cloud-cup-tool",
+          "left": 312.1875,
+          "right": 394.984375,
+          "top": 230.921875,
+          "bottom": 295.5,
+          "width": 82.796875,
+          "height": 64.578125,
+          "hit": true
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    "便利贴：封面进入今天、再次打开五项待办、关闭",
+    "海螺：打开及收起声音页",
+    "杯子：点击显示原计时说明与开始入口",
+    "软软：原短按说明仍可触发",
+    "铅笔：今天页可打开真实写作区"
+  ],
+  "errors": []
+}

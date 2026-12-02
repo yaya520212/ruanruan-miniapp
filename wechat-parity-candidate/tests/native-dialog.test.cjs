@@ -1,0 +1,3 @@
+const{test}=require('node:test');const assert=require('node:assert/strict');const{showNativeDialog}=require('../adapter/nativeDialog.cjs');
+test('a rejected native modal rejects its promise instead of hanging startup',async()=>{await assert.rejects(showNativeDialog({showModal:options=>options.fail({errMsg:'showModal:fail invalid confirmText'})},{confirmText:'导入备份'}),/invalid confirmText/)});
+test('native cancellation is returned without treating it as agreement',async()=>{const answer=await showNativeDialog({showModal:options=>options.success({confirm:false,cancel:true})},{confirmText:'导入备份'});assert.equal(answer.confirm,false)});

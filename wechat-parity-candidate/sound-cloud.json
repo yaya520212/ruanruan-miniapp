@@ -1,0 +1,38 @@
+{
+  "/sounds/collected/music.mp3": {
+    "source": "cloud://ya-d0g8o2uls1f4920c1.7961-ya-d0g8o2uls1f4920c1-1447769254/ruanruan/assets-v1/57e018a58b1572d54967.mp3",
+    "file": "57e018a58b1572d54967.mp3"
+  },
+  "/sounds/collected/stars-for-you.m4a": {
+    "source": "cloud://ya-d0g8o2uls1f4920c1.7961-ya-d0g8o2uls1f4920c1-1447769254/ruanruan/assets-v1/e28468ecc5bc7dec6d6d.m4a",
+    "file": "e28468ecc5bc7dec6d6d.m4a"
+  },
+  "/sounds/collected/nsdr-midday-rest-louder.m4a": {
+    "source": "cloud://ya-d0g8o2uls1f4920c1.7961-ya-d0g8o2uls1f4920c1-1447769254/ruanruan/assets-v1/d4f75f2dad10080048e9.m4a",
+    "file": "d4f75f2dad10080048e9.m4a"
+  },
+  "/sounds/collected/floating-tabs.m4a": {
+    "source": "cloud://ya-d0g8o2uls1f4920c1.7961-ya-d0g8o2uls1f4920c1-1447769254/ruanruan/assets-v1/244a96e48a1a141ec855.m4a",
+    "file": "244a96e48a1a141ec855.m4a"
+  },
+  "/sounds/collected/before-the-lights.mp3": {
+    "source": "cloud://ya-d0g8o2uls1f4920c1.7961-ya-d0g8o2uls1f4920c1-1447769254/ruanruan/assets-v1/a0302089d2c05eaa4a47.mp3",
+    "file": "a0302089d2c05eaa4a47.mp3"
+  },
+  "/sounds/collected/crystal-bowl-balanced.mp3": {
+    "source": "cloud://ya-d0g8o2uls1f4920c1.7961-ya-d0g8o2uls1f4920c1-1447769254/ruanruan/assets-v1/b36a6836001cc4ccba9f.mp3",
+    "file": "b36a6836001cc4ccba9f.mp3"
+  },
+  "/sounds/collected/hand-rub-good.mp3": {
+    "source": "cloud://ya-d0g8o2uls1f4920c1.7961-ya-d0g8o2uls1f4920c1-1447769254/ruanruan/assets-v1/681ea013d9cf4f10acba.mp3",
+    "file": "681ea013d9cf4f10acba.mp3"
+  },
+  "/sounds/book-flip-user.mp3": {
+    "source": "cloud://ya-d0g8o2uls1f4920c1.7961-ya-d0g8o2uls1f4920c1-1447769254/ruanruan/assets-v1/7c8c729525bb747be2dd.mp3",
+    "file": "7c8c729525bb747be2dd.mp3"
+  },
+  "/sounds/ruanruan-jelly-long-pop.mp3": {
+    "source": "cloud://ya-d0g8o2uls1f4920c1.7961-ya-d0g8o2uls1f4920c1-1447769254/ruanruan/assets-v1/85b7ea9f08732be8bcd5.mp3",
+    "file": "85b7ea9f08732be8bcd5.mp3"
+  }
+}
